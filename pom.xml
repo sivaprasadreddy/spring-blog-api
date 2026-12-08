@@ -21,7 +21,7 @@
         <spring-modulith.version>2.2.0</spring-modulith.version>
         <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
         <org.mapstruct.version>1.6.3</org.mapstruct.version>
-        <tc-mailpit.version>1.4.0</tc-mailpit.version>
+        <tc-mailpit.version>1.4.1</tc-mailpit.version>
         <taikai.version>3.1.0</taikai.version>
         <archunit.version>1.5.1</archunit.version>
         <bootui.version>2.6.0</bootui.version>
