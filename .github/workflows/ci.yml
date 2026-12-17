@@ -38,7 +38,7 @@ jobs:
         run: chmod +x mvnw
 
 #      - name: BootUI diagnostics
-#        uses: jdubois/boot-ui@v2.5.0
+#        uses: jdubois/boot-ui@v2.8.0
 #        with:
 #          app-command: ./mvnw spring-boot:run -Dbootui.enabled=on
 #          policy: bootui-policy.json
@@ -50,8 +50,8 @@ jobs:
         name: Login to Docker Hub
         uses: docker/login-action@v4
         with:
-          username: ${{ secrets.DOCKERHUB_USERNAME }}
-          password: ${{ secrets.DOCKERHUB_TOKEN }}
+          username: ${{ env.DOCKERHUB_USERNAME }}
+          password: ${{ env.DOCKERHUB_TOKEN }}
 
       - if: ${{ github.ref == 'refs/heads/release' }}
         name: Build and Publish Docker Image
