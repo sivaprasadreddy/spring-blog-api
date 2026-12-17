@@ -2,7 +2,6 @@ package com.sivalabs.blog.auth.domain;
 
 import com.sivalabs.blog.users.domain.models.Role;
 import java.io.Serial;
-import java.io.Serializable;
 import java.util.Collection;
 import java.util.Set;
 import org.jspecify.annotations.NonNull;
@@ -10,7 +9,7 @@ import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
-class SecurityUser implements UserDetails, Serializable {
+class SecurityUser implements UserDetails {
     @Serial
     private static final long serialVersionUID = 1L;
 

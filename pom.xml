@@ -19,12 +19,12 @@
     <properties>
         <java.version>25</java.version>
         <spring-modulith.version>2.2.0</spring-modulith.version>
-        <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
+        <springdoc-openapi.version>3.3.0</springdoc-openapi.version>
         <org.mapstruct.version>1.6.3</org.mapstruct.version>
         <tc-mailpit.version>1.4.1</tc-mailpit.version>
         <taikai.version>3.1.0</taikai.version>
         <archunit.version>1.5.1</archunit.version>
-        <bootui.version>2.7.0</bootui.version>
+        <bootui.version>2.8.0</bootui.version>
         <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <jacoco.minimum.coverage>75%</jacoco.minimum.coverage>
         <spotless.version>3.12.0</spotless.version>
